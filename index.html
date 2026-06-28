@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentify Systems (SMC-Private) Limited</title>
+    <style>
+        /* Modern CSS Variables & Reset */
+        :root {
+            --primary-color: #0a2540;
+            --accent-color: #00d4b2;
+            --text-dark: #1c2a38;
+            --text-light: #637381;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: var(--primary-color);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: #b4c6ef;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0a2540 0%, #103a61 100%);
+            color: var(--white);
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #b4c6ef;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+        }
+
+        .badge-verified {
+            display: inline-flex;
+            align-items: center;
+            background: rgba(0, 212, 178, 0.15);
+            border: 1px solid var(--accent-color);
+            color: var(--accent-color);
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: -50px auto 60px auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Grid System */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* Corporate Cards */
+        .card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+            border: 1px solid #eef2f6;
+            transition: var(--transition);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 60px rgba(10, 37, 64, 0.08);
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 15px;
+        }
+
+        /* Elegant Info Table */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .info-table tr {
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .info-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .info-table th {
+            text-align: left;
+            padding: 15px 0;
+            color: var(--text-light);
+            font-weight: 500;
+            font-size: 0.95rem;
+            width: 40%;
+        }
+
+        .info-table td {
+            text-align: right;
+            padding: 15px 0;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        /* Status Pills */
+        .pill {
+            background-color: #e6fcf5;
+            color: #0ca678;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* Legal Footnote Card */
+        .full-width-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            border-left: 4px solid var(--primary-color);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+        }
+
+        .full-width-card p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        /* Professional Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 100px;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--accent-color);
+        }
+
+        footer p {
+            opacity: 0.7;
+            margin-bottom: 8px;
+        }
+
+        footer .copyright {
+            opacity: 0.9;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Professional Navbar -->
+    <nav>
+        <div class="logo">ZENTIFY<span>SYSTEMS</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#corporate-profile">Corporate Profile</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Impactful Hero Section -->
+    <section class="hero">
+        <div class="badge-verified">✓ FBR Registered Taxpayer</div>
+        <h1 style="margin-top: 15px;">ZENTIFY SYSTEMS (SMC-PRIVATE) LIMITED</h1>
+        <p>Innovating digital solutions with legal compliance and absolute structural transparency.</p>
+    </section>
+
+    <!-- Main Dynamic Section -->
+    <div class="container" id="corporate-profile">
+        <div class="grid">
+            
+            <!-- Left Card: Registration Identity -->
+            <div class="card">
+                <div class="card-title">Registration Credentials</div>
+                <table class="info-table">
+                    <tr>
+                        <th>Company Name</th>
+                        <td>ZENTIFY SYSTEMS (SMC-PRIVATE) LIMITED</td>
+                    </tr>
+                    <tr>
+                        <th>Registration No.</th>
+                        <td>0262104</td>
+                    </tr>
+                    <tr>
+                        <th>Incorporation No.</th>
+                        <td>850407973</td>
+                    </tr>
+                    <tr>
+                        <th>Date of Registration</th>
+                        <td>02-July-2024</td>
+                    </tr>
+                    <tr>
+                        <th>Type of Person</th>
+                        <td><span class="pill">Company</span></td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Right Card: Statutory Operations -->
+            <div class="card">
+                <div class="card-title">Operational Scope</div>
+                <table class="info-table">
+                    <tr>
+                        <th>Activity Type</th>
+                        <td><span class="pill" style="background-color: #eef3ff; color: #3b5bdb;">Business</span></td>
+                    </tr>
+                    <tr>
+                        <th>Principal Tax Office</th>
+                        <td>CRO Peshawar</td>
+                    </tr>
+                    <tr>
+                        <th>Registered Address</th>
+                        <td style="font-size: 0.9rem; font-weight: 500; text-align: right; max-width: 250px;">
+                            Khall District, Dir Lower, KPK, Temargara, 18250 Pakistan
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+        <!-- Compliance / Legal Footnote Section -->
+        <div class="full-width-card">
+            <p><strong>Regulatory Notice:</strong> This profile is generated strictly in accordance with official data retrieved from the Taxpayer Registration Certificate issued under Section 181C of the Income Tax Ordinance 2001 by the Federal Board of Revenue (FBR), Government of Pakistan.</p>
+        </div>
+    </div>
+
+    <!-- Corporate Footer -->
+    <footer>
+        <p class="copyright">&copy; 2026 Zentify Systems (SMC-Private) Limited. All Rights Reserved.</p>
+        <p style="font-size: 0.8rem;">Registered Office: Khall District, Dir Lower, KPK, Temargara, Pakistan.</p>
+    </footer>
+
+</body>
+</html>
